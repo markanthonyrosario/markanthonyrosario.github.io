@@ -42,7 +42,7 @@ class: 'post-template'
                     {% if forloop.index == page.tags.size %}
                        <a href='{{ site.baseurl }}/tag/{{ tag }}'>{{ tag | capitalize }}</a>
                     {% else %}
-                       <a href='{{ site.baseurl }}tag/{{ tag }}'>{{ tag | capitalize }}</a>,
+                       <a href='{{ site.baseurl }}/tag/{{ tag }}'>{{ tag | capitalize }}</a>,
                     {% endif %}
                 {% endfor %}
                 {% endif %}
