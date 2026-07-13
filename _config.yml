@@ -10,11 +10,12 @@ language: 'en-uk'
 name: "Let's Make It Easy for everyone to do the right thing."
 description: "Mark Anthony Rosario"
 
-short_url: 'jekyllt.github.io/jasper/'
+url: "https://markanthonyrosario.github.io"
+short_url: "markanthonyrosario.github.io"
 google_analytics: UA-69281367-1
 disqus: username
-# edit baseurl to simply '/' if using as your personal page (instead of a project page)
-baseurl: /
+# For a user site, keep baseurl empty.
+baseurl: ""
 
 # Permalinks
 permalink: /:title
@@ -22,7 +23,8 @@ permalink: /:title
 # permalink: /tag/:tag
 
 # gems and other configs
-plugins: [jekyll-paginate]
+plugins:
+  - jekyll-paginate
 
 # Additional settings available on the front-matter
 # Site logo in the index.html (as in demo.ghost.io)
