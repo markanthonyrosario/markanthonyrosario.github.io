@@ -10,4 +10,4 @@ logo: 'assets/images/ghost.png'
 author: mark
 categories: uncategorized
 ---
-<!-- wp:paragraph -->  <p>Here's a bit of wisdom from Richard Branson, one of most successful businessman out there.</p>  <!-- /wp:paragraph -->
+<p>Here's a bit of wisdom from Richard Branson, one of most successful businessman out there.</p>  

@@ -10,4 +10,4 @@ logo: 'assets/images/ghost.png'
 author: mark
 categories: uncategorized
 ---
-<!-- wp:paragraph -->  <p><a href="http://lifehacker.com/never-touch-things-twice-1752117533">http://lifehacker.com/never-touch-things-twice-1752117533</a></p>  <!-- /wp:paragraph -->
+<p><a href="http://lifehacker.com/never-touch-things-twice-1752117533">http://lifehacker.com/never-touch-things-twice-1752117533</a></p>  
